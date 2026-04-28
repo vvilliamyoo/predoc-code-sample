@@ -1,11 +1,8 @@
 # Overview
 
 This repository is a code sample for predoctoral researcher applications. It contains 
-
 the majority of the code for a research project extending the analysis of a paper by 
-
 Nathaniel Baum-Snow titled ["Did Highways Cause Suburbanization?"](https://academic.oup.com/qje/article-abstract/122/2/775/1942140?redirectedFrom=fulltext) Analysis was performed 
-
 in Stata, with Excel and Python being used for data cleaning.
 
 ## msa\_list
